@@ -1,0 +1,26 @@
+[
+    {  
+      "podcastName": "flow",
+      "episode": "CBUM - Flow #319",
+      "videoId": "pQSuQmUfS30",
+      "categories": ["saúde", "esporte", "bodybuilder"]
+   },
+   {
+      "podcastName": "flow",
+      "episode": "CBUM - Flow #339",
+      "videoId": "4KDGTdiOV4I",
+      "categories": ["esporte", "corrida"]
+    },
+   {
+      "podcastName": "flow",
+      "episode": "André - Flow #339",
+      "videoId": "000000",
+      "categories": ["futebol", "academia"]
+    },
+    {
+      "podcastName": "venus",
+      "episode": "Xuxa",
+      "videoId": "000000",
+      "categories": ["humor"]
+    }
+  ]
